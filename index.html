@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CSS Learning Playground (Bootstrap-like naming)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Purpose: A self-contained page demonstrating core CSS topics with Bootstrap-like class names. -->
+  <header class="bg-gradient-primary text-white py-4">
+    <div class="container">
+      <h1 class="h2 m-0">CSS Learning Playground</h1>
+      <p class="m-0 opacity-75">Tables, spacing, opacity, filters, shadows, gradients, transforms (2D/3D), forms, grid, box model, z-index, media queries.</p>
+    </div>
+  </header>
+
+  <nav class="container py-3">
+    <!-- Comment: Quick TOC for navigation -->
+    <div class="row g-2">
+      <div class="col-6 col-md-3"><a class="btn btn-outline-secondary w-100" href="#tables">Tables</a></div>
+      <div class="col-6 col-md-3"><a class="btn btn-outline-secondary w-100" href="#spacing">Margin & Padding</a></div>
+      <div class="col-6 col-md-3"><a class="btn btn-outline-secondary w-100" href="#opacity">Opacity</a></div>
+      <div class="col-6 col-md-3"><a class="btn btn-outline-secondary w-100" href="#filters">Filters</a></div>
+      <div class="col-6 col-md-3"><a class="btn btn-outline-secondary w-100" href="#shadows">Shadows</a></div>
+      <div class="col-6 col-md-3"><a class="btn btn-outline-secondary w-100" href="#gradients">Gradients</a></div>
+      <div class="col-6 col-md-3"><a class="btn btn-outline-secondary w-100" href="#transform-2d">2D Transforms</a></div>
+      <div class="col-6 col-md-3"><a class="btn btn-outline-secondary w-100" href="#transform-3d">3D Transforms</a></div>
+      <div class="col-6 col-md-3"><a class="btn btn-outline-secondary w-100" href="#forms">Forms</a></div>
+      <div class="col-6 col-md-3"><a class="btn btn-outline-secondary w-100" href="#grid">CSS Grid</a></div>
+      <div class="col-6 col-md-3"><a class="btn btn-outline-secondary w-100" href="#box-model">Box Model</a></div>
+      <div class="col-6 col-md-3"><a class="btn btn-outline-secondary w-100" href="#z-index">Z-Index</a></div>
+      <div class="col-12 col-md-3"><a class="btn btn-outline-secondary w-100" href="#media-queries">Media Queries</a></div>
+    </div>
+  </nav>
+
+  <main class="container pb-5">
+    <!-- SECTION: Tables -->
+    <!-- Topic: Tables — What/Why: Present tabular data; demo striped, bordered, hover states. -->
+    <section id="tables" class="py-4">
+      <h2 class="h4">Tables</h2>
+      <div class="card p-3">
+        <table class="table table-striped table-bordered table-hover">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Name</th>
+              <th>Status</th>
+              <th>Score</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Alpha</td>
+              <td><span class="badge bg-success">Active</span></td>
+              <td>95</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Beta</td>
+              <td><span class="badge bg-warning">Pending</span></td>
+              <td>79</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Gamma</td>
+              <td><span class="badge bg-danger">Blocked</span></td>
+              <td>60</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION: Spacing (Margin & Padding) -->
+    <!-- Topic: Spacing utilities — What/Why: Control layout rhythm with margin/padding scales (m-*, p-*). -->
+    <section id="spacing" class="py-4">
+      <h2 class="h4">Spacing (Margin & Padding)</h2>
+      <div class="row">
+        <div class="col-12 col-md-6">
+          <div class="card p-3 m-2">
+            <div class="bg-light p-1 m-0">.p-1 .m-0</div>
+            <div class="bg-light p-2 m-1">.p-2 .m-1</div>
+            <div class="bg-light p-3 m-2">.p-3 .m-2</div>
+            <div class="bg-light p-4 m-3">.p-4 .m-3</div>
+            <div class="bg-light p-5 m-4">.p-5 .m-4</div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="card p-3 m-2">
+            <div class="bg-light px-4 py-2 my-2">.px-4 .py-2 .my-2</div>
+            <div class="bg-light mt-4 mb-1 ms-3 me-0">.mt-4 .mb-1 .ms-3 .me-0</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: Opacity -->
+    <!-- Topic: Opacity — What/Why: Visual emphasis/de-emphasis; hover/focus transitions. -->
+    <section id="opacity" class="py-4">
+      <h2 class="h4">Opacity</h2>
+      <div class="row g-3">
+        <div class="col-6 col-md-3"><div class="demo-box bg-primary text-white opacity-100">opacity-100</div></div>
+        <div class="col-6 col-md-3"><div class="demo-box bg-primary text-white opacity-75">opacity-75</div></div>
+        <div class="col-6 col-md-3"><div class="demo-box bg-primary text-white opacity-50">opacity-50</div></div>
+        <div class="col-6 col-md-3"><div class="demo-box bg-primary text-white opacity-25">opacity-25</div></div>
+      </div>
+    </section>
+
+    <!-- SECTION: Filters -->
+    <!-- Topic: Filters — What/Why: Post-processing effects like blur, grayscale; useful for thumbnails, banners. -->
+    <section id="filters" class="py-4">
+      <h2 class="h4">Filters</h2>
+      <div class="row g-3">
+        <div class="col-6 col-md-4">
+          <div class="demo-box bg-gradient filter-blur"><strong>filter-blur</strong></div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="demo-box bg-gradient filter-grayscale"><strong>filter-grayscale</strong></div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="demo-box bg-gradient filter-sepia"><strong>filter-sepia</strong></div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="demo-box bg-gradient filter-contrast-150"><strong>contrast-150%</strong></div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="demo-box bg-gradient filter-saturate-200"><strong>saturate-200%</strong></div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="demo-box bg-gradient filter-hue-rotate-90"><strong>hue-rotate 90°</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: Shadows -->
+    <!-- Topic: Shadows — What/Why: Elevation & depth; emphasize cards and modals. -->
+    <section id="shadows" class="py-4">
+      <h2 class="h4">Shadows</h2>
+      <div class="row g-3">
+        <div class="col-12 col-md-4"><div class="card p-3 shadow-none">.shadow-none</div></div>
+        <div class="col-12 col-md-4"><div class="card p-3 shadow-sm">.shadow-sm</div></div>
+        <div class="col-12 col-md-4"><div class="card p-3 shadow">.shadow</div></div>
+        <div class="col-12 col-md-4"><div class="card p-3 shadow-lg">.shadow-lg</div></div>
+      </div>
+    </section>
+
+    <!-- SECTION: Gradients -->
+    <!-- Topic: Gradients — What/Why: Background styling; directional & radial gradients for modern UI. -->
+    <section id="gradients" class="py-4">
+      <h2 class="h4">Gradients</h2>
+      <div class="row g-3">
+        <div class="col-12 col-md-4"><div class="demo-box bg-gradient">.bg-gradient</div></div>
+        <div class="col-12 col-md-4"><div class="demo-box bg-gradient-primary">.bg-gradient-primary</div></div>
+        <div class="col-12 col-md-4"><div class="demo-box bg-gradient-radial">.bg-gradient-radial</div></div>
+      </div>
+    </section>
+
+    <!-- SECTION: 2D Transforms -->
+    <!-- Topic: 2D Transform — What/Why: Rotate/scale/translate/skew to create motion and focus. -->
+    <section id="transform-2d" class="py-4">
+      <h2 class="h4">2D Transforms</h2>
+      <div class="row g-3">
+        <div class="col-6 col-md-3"><div class="demo-box transform rotate-15">.rotate-15</div></div>
+        <div class="col-6 col-md-3"><div class="demo-box transform rotate--15">.rotate--15</div></div>
+        <div class="col-6 col-md-3"><div class="demo-box transform scale-110">.scale-110</div></div>
+        <div class="col-6 col-md-3"><div class="demo-box transform skew-10">.skew-10</div></div>
+        <div class="col-6 col-md-3"><div class="demo-box transform translate-x-2">.translate-x-2</div></div>
+        <div class="col-6 col-md-3"><div class="demo-box transform translate-y--2">.translate-y--2</div></div>
+      </div>
+    </section>
+
+    <!-- SECTION: 3D Transforms -->
+    <!-- Topic: 3D Transform — What/Why: Depth & perspective for interactive cards and scenes. -->
+    <section id="transform-3d" class="py-4">
+      <h2 class="h4">3D Transforms</h2>
+      <div class="row g-3 align-items-stretch">
+        <div class="col-12 col-md-6">
+          <div class="card p-4 perspective-1000 transform-style-3d text-center">
+            <div class="demo-card-3d rotateX-15 bg-gradient text-white">rotateX-15</div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="card p-4 perspective-1000 transform-style-3d text-center">
+            <div class="demo-card-3d rotateY-15 bg-gradient-primary text-white">rotateY-15</div>
+          </div>
+        </div>
+        <div class="col-12">
+          <div class="card p-4 perspective-1000 transform-style-3d text-center">
+            <div class="demo-card-3d animate-rotate3d bg-gradient-radial text-white">animate-rotate3d</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: Forms -->
+    <!-- Topic: Forms — What/Why: Collect user input; consistent fields, labels, states, and groups. -->
+    <section id="forms" class="py-4">
+      <h2 class="h4">Forms</h2>
+      <form class="card p-3">
+        <div class="mb-3">
+          <label class="form-label" for="name">Name</label>
+          <input class="form-control" id="name" placeholder="Enter your name" />
+          <div class="form-text">We'll never share your name with anyone else.</div>
+        </div>
+        <div class="mb-3">
+          <label class="form-label" for="country">Country</label>
+          <select class="form-select" id="country">
+            <option>Choose...</option>
+            <option>USA</option>
+            <option>India</option>
+            <option>Germany</option>
+          </select>
+        </div>
+        <div class="mb-3 form-check">
+          <input class="form-check-input" type="checkbox" id="terms" />
+          <label class="form-check-label" for="terms">I agree to the terms</label>
+        </div>
+        <div class="mb-3 input-group">
+          <span class="input-group-text">@</span>
+          <input class="form-control" placeholder="username" />
+          <button class="btn btn-primary" type="button">Go</button>
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+    </section>
+
+    <!-- SECTION: CSS Grid -->
+    <!-- Topic: CSS Grid — What/Why: Two-dimensional layout; responsive cards & dashboards. -->
+    <section id="grid" class="py-4">
+      <h2 class="h4">CSS Grid</h2>
+      <div class="card p-3">
+        <div class="grid">
+          <div class="grid-item g-col-4">.g-col-4</div>
+          <div class="grid-item g-col-4">.g-col-4</div>
+          <div class="grid-item g-col-4">.g-col-4</div>
+          <div class="grid-item g-col-6 g-col-md-4">.g-col-6 .g-col-md-4</div>
+          <div class="grid-item g-col-6 g-col-md-8">.g-col-6 .g-col-md-8</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: Box Model -->
+    <!-- Topic: Box Model — What/Why: Understand content, padding, border, margin; box-sizing differences. -->
+    <section id="box-model" class="py-4">
+      <h2 class="h4">Box Model</h2>
+      <div class="row g-3">
+        <div class="col-12 col-md-6">
+          <div class="card p-3">
+            <div class="demo-box-outer">
+              <div class="demo-box-inner demo-content-box">content-box (default)</div>
+            </div>
+            <p class="m-0 text-muted">Padding & border add to total width/height.</p>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="card p-3">
+            <div class="demo-box-outer">
+              <div class="demo-box-inner demo-border-box">border-box</div>
+            </div>
+            <p class="m-0 text-muted">Padding & border included in declared size.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: Z-Index -->
+    <!-- Topic: Z-Index — What/Why: Control stacking order of positioned elements. -->
+    <section id="z-index" class="py-4">
+      <h2 class="h4">Z-Index</h2>
+      <div class="card p-4 position-relative z-demo">
+        <div class="z-card bg-primary text-white position-absolute z-1">z-1</div>
+        <div class="z-card bg-success text-white position-absolute z-3">z-3 (on top)</div>
+        <div class="z-card bg-warning text-dark position-absolute z-0">z-0 (bottom)</div>
+      </div>
+    </section>
+
+    <!-- SECTION: Media Queries -->
+    <!-- Topic: Media Queries — What/Why: Responsive behavior; show/hide & reflow at breakpoints. -->
+    <section id="media-queries" class="py-4">
+      <h2 class="h4">Media Queries</h2>
+      <div class="card p-3">
+        <p class="m-0">
+          <span class="badge d-inline d-md-none bg-danger">Visible only &lt; md</span>
+          <span class="badge d-none d-md-inline bg-success">Visible md+</span>
+        </p>
+        <p class="mt-3 text-sm-start text-md-center text-lg-end">Responsive text alignment: start on small, center on md, end on lg.</p>
+        <div class="row mt-3">
+          <div class="col-12 col-md-6 col-lg-4"><div class="card p-3">.col-12 .col-md-6 .col-lg-4</div></div>
+          <div class="col-12 col-md-6 col-lg-4"><div class="card p-3">.col-12 .col-md-6 .col-lg-4</div></div>
+          <div class="col-12 col-md-6 col-lg-4"><div class="card p-3">.col-12 .col-md-6 .col-lg-4</div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-5 text-center text-muted">
+    <div class="container">Built for learning — Bootstrap-like class names, no external deps.</div>
+  </footer>
+</body>
+</html>
